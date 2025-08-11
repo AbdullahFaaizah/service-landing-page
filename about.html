@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+    <!---------------------------header----------------------------->
+    <header class="header">
+        <a href="#"><img src="./faaizah.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+        <i class='bx bx-window-close' onclick="closeMenu()"></i> 
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class='bx bx-menu' onclick="openMenu()"></i> 
+    </header>
+
+    <!-------------------- sub-header section ----------------->
+    <section class="sub-header" id="sub-header">
+         <h1>About <span>Me</span></h1>
+    </section>
+
+   <!-------------------- about section ----------------->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="./images (3).jpg" alt="">
+        </div>
+        <div class="about-text">
+            <h4><span>I'm a </span>Design Technologist</h4>
+            <p>As a design technologist, I am a proud Muslimah who is passionate about blending creativity with purpose. I specialize in crafting visually appealing, user-friendly digital experiences through a combination of front-end development,Responsive website designs, UI/UX design, and graphic design. My work reflects not just technical expertise, but also strong values of integrity, precision, and intentionality.<br>
+
+Rooted in my faith, I strive to bring excellence, beauty, and clarity into everything I create. I believe that technology should serve a purpose to inform, inspire, and connect, and I aim to build products that do just that.
+
+With a deep understanding of design principles and coding standards, I create solutions that are both aesthetic and functional. From developing clean, responsive interfaces to building seamless user journeys, I bring ideas to life in ways that are meaningful and impactful.<br>
+
+Whether it's a website, a mobile-friendly layout, or a complete brand identity, I approach each project with care, creativity, and a strong sense of responsibility not just as a technologist, but as a Muslimah committed to positive change.</p>
+            <a href="contact.html" class="btn">Let's Talk</a>
+        </div>
+    </section>
+
+    <section class="others" id="others">
+        <div class="sub-text-title">
+            <h2>Why <span>Me?</span></h2>
+        </div>
+        <div class="others-img">
+            <img src="./faaizah.png" alt="">
+            <span class="circle-spin"></span>
+        </div>
+        <div class="others-text">
+            <h3><span>As</span> a Design Technologist and a web development trainer</h3>
+            <p>
+                - I help individuals unlock their creative potential and think critically about design and user interaction. I emphasize the importance of clean code, accessible interfaces, and purposeful design choices. Through hands-on training, I provide real-world insights that prepare learners for success in the fast-evolving tech landscape.<br>
+                - I bring values of discipline, patience, and integrity into my work. I strive to be a positive example for young women, especially those in underrepresented communities, proving that one can be both spiritually grounded and technologically skilled. My faith fuels my drive to create and teach with sincerity and clarity.<br>
+                - I guide learners in understanding the principles of modern web development, UI/UX design, and visual storytelling, helping them transform creative ideas into functional digital experiences. My approach combines practical instruction with a passion for excellence, ensuring that every student feels confident and inspired.<br>
+            </p>
+        </div>
+        <div>
+            <a href="contact.html" class="btn">Hire Me</a>
+        </div>
+    </section>
+
+        <!------------------ footer ------------------>
+    <footer class="footer">
+            <div class="attribution">
+                <p>Design with <i class="bx bx-heart"></i> By Faaizah</p>
+            </div>
+            <div class="move-up">
+                <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+            </div>
+    </footer>
+        <!------ JS for toggle menu----->
+    <script>
+            var navMenu = document.getElementById("navMenu");
+
+            function openMenu() {
+                navMenu.style.right = "0";
+            }
+
+            
+            function closeMenu() {
+                navMenu.style.right = "-200px";
+            }
+    </script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+    <!---------------------------header----------------------------->
+    <header class="header">
+        <a href="#"><img src="./faaizah.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+        <i class='bx bx-window-close' onclick="closeMenu()"></i> 
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class='bx bx-menu' onclick="openMenu()"></i> 
+    </header>
+
+    <!-------------------- sub-header section ----------------->
+    <section class="sub-header" id="sub-header">
+          <h1><span>My </span>Services</h1>
+    </section>
+
+      <!------------------ services section ------------------>
+    <section class="services" id="services">
+        <div class="text-title">
+            <h2>What I<span> Do?</span></h2>
+        </div>
+        <div class="services-content">
+            <div class="box">
+                <div class="icons">
+                    <i class="bx bx-code"></i>
+                </div>
+                <h3>Responsive Website Design</h3>
+                <p>I specialize in creating responsive websites that automatically adapt to any screen size and orientation, ensuring a seamless and consistent experience for all users.
+                    I test each project thoroughly across various devices and browsers to ensure complete reliability. Whether it's a landing page, portfolio site, or e-commerce platform, I make sure it’s fast, clean, and visually engaging everywhere.
+                </p>
+                <a href="#" class="btn">Start a project </a>
+            </div>
+            <div class="box">
+                <div class="icons">
+                    <i class="bx bx-layout"></i>
+                </div>
+                <h3>UI/UX Design</h3>
+                <p>I craft intuitive, visually appealing interfaces that are not only beautiful but also easy to navigate and user-friendly.
+                    I focus on the entire user journey from the moment a person lands on your app or website to their final interaction. I begin with research and wireframing, move through layout and interaction design, and polish it all with thoughtful details like icons, color schemes, and smooth transitions.
+                    My goal is to make every digital experience seamless and enjoyable. Whether it's a mobile app, a landing page, or a complex dashboard, I ensure that users feel confident, engaged, and satisfied as they move through each screen.
+                </p>
+                <a href="#" class="btn">Start a Project</a>
+            </div>
+            <div class="box">
+                <div class="icons">
+                    <i class="bx bx-pen"></i>
+                </div>
+                <h3>Graphics Design</h3>
+                <p> I transform ideas into captivating visuals that speak directly to your audience. From logos to posters, social media content to brand identity kits every design I create is intentional, meaningful, and aligned with your brand’s personality.
+                    I combine creativity with strategy to design materials that not only look good but also serve a purpose. Whether you're launching a product, promoting a service, or building your brand, I ensure that your visuals are consistent, impactful, and memorable.
+                </p>
+                <a href="contact.html" class="btn">Start a Project</a>
+        </div>
+    </section>
+
+    <section class="others">
+        <div class="sub-text-title">
+            <h2>Others<span> Services</span></h2>
+        </div>
+        <div class="others-img">
+            <img src="./images.jpg" alt="">
+            <span class="circle-spin"></span>
+        </div>
+        <div class="others-text">
+            <h3>Web Development<span> Training</span></h3>
+            <p>
+             - I offer hands-on web development training tailored for beginners and aspiring developers who are passionate about building beautiful and functional websites. As a Web Developement trainer, I provide a structured learning path that makes it easy to understand how websites work starting with the basics of HTML, CSS, and layout.<br>
+             - My training sessions are practical and interactive, designed to give learners real-life skills they can apply immediately. We work on live projects together from building simple landing pages to creating fully responsive, multi-page websites. I ensure students gain confidence in writing clean code, using media queries for responsiveness, and understanding web accessibility best practices.<br>
+             - I will also introduce tools and techniques used by professionals in the industry like the importance of user-centered design, and how to test your websites across devices.
+
+            </p>
+        </div>
+        <div>
+            <a href="contact.html" class="btn">Enrol Now</a>
+        </div>
+    </section>
+
+        <!------------------ footer ------------------>
+    <footer class="footer">
+            <div class="attribution">
+                <p>Design with <i class="bx bx-heart"></i> By Faaizah</p>
+            </div>
+            <div class="move-up">
+                <a href="#sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+            </div>
+    </footer>
+        <!------ JS for toggle menu----->
+    <script>
+            var navMenu = document.getElementById("navMenu");
+
+            function openMenu() {
+                navMenu.style.right = "0";
+            }
+
+            
+            function closeMenu() {
+                navMenu.style.right = "-200px";
+            }
+    </script>
+</body>
+</html>
